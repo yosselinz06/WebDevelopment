@@ -8,7 +8,7 @@ body {
     font-family: Arial, sans-serif;
     line-height: 1.6;
     background-color: #f4f4f4; 
-    color: #222;
+    color: black;
 }
 
 /* header styles */
@@ -88,7 +88,7 @@ nav a:hover {
 .section h2 {
   font-size: 32px;
   margin-bottom: 20px;
-  color: #111827;
+  color: black;
 }
 
 .project-container {
@@ -121,4 +121,27 @@ footer {
   background: #111827;
   color: white;
   margin-top: 30px;
+}
+
+.dark{
+    background-color: #111827;
+    color: white;
+}
+
+.dark .section {
+    background: #1f2937;
+    color: white;
+}
+
+.dark .project-card {
+    background: #374151;
+    color: white;
+}
+
+#darkModeBtn{
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
 }
