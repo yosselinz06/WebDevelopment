@@ -1,5 +1,5 @@
 # WebDevelopment
-##Learning how to build a portfolio website
+## Learning how to build a portfolio website
 
 - HTML is the backbone
 - CSS is the style
